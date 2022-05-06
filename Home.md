@@ -1,3 +1,1 @@
-AncapFramework Wiki...
-* доступна на русском
-* available on English
+Welcome to the AncapFramework Wiki! See the contents page a little to the right.
