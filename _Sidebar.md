@@ -8,8 +8,8 @@
     * [[Настройка ancapplugin.yml]]
     * [[Команды]]
     * [[Ивенты]]
-    * [[Конфигурация]]
     * [[PacketAPI и билдеры]]
+    * [[Конфигурация]]
 * **[[Использование AncapMisc]]**
     * [[Работа с плейсхолдерами и их источниками]]
     * [[Работа с пакетом ru.ancap.misc.economy]]
@@ -25,8 +25,8 @@
     * [[Setting the ancapplugin.yml]]
     * [[Commands]]
     * [[Events]]
-    * [[Configuration]]
     * [[PacketAPI and builders]]
+    * [[Configuration]]
 * **[[Using the AncapMisc]]**
     * [[Working with placeholders and its sources]]
     * [[Working with packet ru.ancap.misc.economy]]
