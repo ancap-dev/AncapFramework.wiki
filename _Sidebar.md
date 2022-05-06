@@ -8,6 +8,7 @@
     * [[Настройка ancapplugin.yml]]
     * [[Команды]]
     * [[Ивенты]]
+    * [[Конфигурация]]
     * [[PacketAPI и билдеры]]
 * **[[Использование AncapMisc]]**
     * [[Работа с плейсхолдерами и их источниками]]
@@ -24,6 +25,7 @@
     * [[Setting the ancapplugin.yml]]
     * [[Commands]]
     * [[Events]]
+    * [[Configuration]]
     * [[PacketAPI and builders]]
 * **[[Using the AncapMisc]]**
     * [[Working with placeholders and its sources]]
