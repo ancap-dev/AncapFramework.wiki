@@ -1,3 +1,3 @@
 AncapFramework Wiki...
-* доступен на русском
+* доступна на русском
 * available on English
