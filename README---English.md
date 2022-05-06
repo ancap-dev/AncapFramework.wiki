@@ -57,6 +57,6 @@ Throws events, and also provides a common multilingual config for other plugins.
      <dependency>  
 	     <groupId>ru.ancap</groupId>  
 	     <artifactId>AncapPluginAPI</artifactId>  
-	     <version>1.0.0</version>  
-	     <scope>compile</scope>  
+	     <version>LATEST</version>  
+	     <scope>provided</scope>  
 	 </dependency>
