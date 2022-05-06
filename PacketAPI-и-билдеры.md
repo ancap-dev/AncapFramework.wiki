@@ -1,0 +1,3 @@
+Packet в AncapFramework - это набор Sendable, Packet сам является Sendable. Sendable, как следует из названия, это то, что можно отправить, конкретно, отправить можно к Receiver (получателю). BossBar, Message, Sound, Title и ActionBar также являются Sendable и могут входить в состав пакета.
+
+Инкапсулируя подробности реализации, Packet можно удобно создать с помощью PacketBuilder (интерфейса). В AncapFramework есть уже реализованный AncapPacketBuilderImpl.
