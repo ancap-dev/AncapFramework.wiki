@@ -21,7 +21,7 @@
 
 ## English wiki
 * **[[Creating a plugin]]**
-    * [[Creating AncapPlugin class]]
+    * [[Creating main class]]
     * [[Setting the ancapplugin.yml]]
     * [[Commands]]
     * [[Events]]
