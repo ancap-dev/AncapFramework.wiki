@@ -9,6 +9,7 @@
     * [[Команды]]
     * [[Ивенты]]
     * [[PacketAPI и билдеры]]
+    * [[Языки]]
     * [[Конфигурация]]
 * **[[Использование AncapMisc]]**
     * [[Работа с плейсхолдерами и их источниками]]
@@ -26,6 +27,7 @@
     * [[Commands]]
     * [[Events]]
     * [[PacketAPI and builders]]
+    * [[Languages]]
     * [[Configuration]]
 * **[[Using the AncapMisc]]**
     * [[Working with placeholders and its sources]]
