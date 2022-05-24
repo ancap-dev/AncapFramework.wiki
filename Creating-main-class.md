@@ -47,5 +47,5 @@ These, as is clear from the signature, are methods that return all event listene
             return this.executors;
         }
 
-By declaring the main from AncapPlugin, you open up a huge number of convenient methods available through this. See for yourself in the IDE!
+By declaring the main from AncapPlugin, you open up a huge number of convenient methods available from superclasses. See for yourself in the IDE!
 We will talk in more detail about the open possibilities in the Configuration section.
