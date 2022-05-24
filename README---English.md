@@ -20,7 +20,7 @@ A set of utilities for working with economic. Includes Balance, Wallet, Currency
 The main module of the framework.
 ### ConfigurationAPI
 API for working with plugin configuration files. It supports multilingual configurations, internal placeholders, and also has many other small convenient features. Sample configuration file:
-![image](https://github.com/ancap-dev/AncapFramework/blob/main/META-INF/config1.png)
+![image](https://github.com/ancap-dev/AncapFramework/blob/main/META-INF/config_3.png)
 ### EventAPI
 Null-safe wrappers for Bukkit events. No more NullPointerException, instanceof and ((Player) projectile). As a bonus - AncapHeartbeat and three timers.
 
