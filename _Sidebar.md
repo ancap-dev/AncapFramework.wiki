@@ -7,6 +7,7 @@
     * [[Настройка ancapplugin.yml]]
     * [[Использование LanguageAPI]]
     * [[Использование CommandAPI]]
+    * [[Использование DatabaseAPI]]
     * [[Использование EventAPI]]
     * [[Использование MaterialAPI]]
     * [[Использование WorldIteratorAPI]]
