@@ -27,7 +27,7 @@ I am also the owner of a large ANCAPMINE server with a lot of my own development
 * Forge/fabric mods development - from 40$
 * Emergency fix of bugs in already existing foreign plugins - from 5$
 
-However, its not the minimum threshold, but approximate prices, small tasks can be done cheaper.
+However, its not the minimum threshold, but approximate prices, super small tasks can be done cheaper.
 
 I work on full prepayment. However, in the large task case, sequential payment is possible, but also with partial prepayment.
 
