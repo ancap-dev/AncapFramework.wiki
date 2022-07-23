@@ -26,6 +26,7 @@ CommandAPI is an API for processing user commands in Minecraft.
             Bukkit.getPluginManager().callEvent(event);
         }
     }
+
     @Override
     public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] arguments) {
         if (arguments.length == 0) {
