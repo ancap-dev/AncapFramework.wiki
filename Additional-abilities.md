@@ -1,1 +1,1 @@
-[[[Plugin development service]]
+[[Plugin development service]]
