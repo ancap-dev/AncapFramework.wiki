@@ -1,0 +1,1 @@
+AncapFramework changes the way you create plugins. In a few words - instead of `extends JavaPlugin` you write `extends AncapPlugin`.
