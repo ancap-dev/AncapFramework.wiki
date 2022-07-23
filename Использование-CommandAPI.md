@@ -10,6 +10,7 @@ CommandAPI - API для обработки пользовательских ко
 # Пример кода
 **Как выглядит обработка команд с Bukkit'ом...**
 
+```java
     @Override
     public boolean onCommand(CommandSender sender, Command command, String alias, String[] arguments) {
         if (arguments.length == 0) {
@@ -25,6 +26,7 @@ CommandAPI - API для обработки пользовательских ко
             Bukkit.getPluginManager().callEvent(event);
         }
     }
+
     @Override
     public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] arguments) {
         if (arguments.length == 0) {
@@ -39,9 +41,11 @@ CommandAPI - API для обработки пользовательских ко
         }
         return Collections.emptyList();
     }
+```
 
 **И как бы это написали с CommandAPI от AncapFramework...**
 
+```java
     public LanguageCommandExecutor() {
             super(
                     new CommandDelegator(
@@ -62,6 +66,7 @@ CommandAPI - API для обработки пользовательских ко
                     )
             );
     }
+```
 
 # Регистрация команд
 
@@ -69,12 +74,14 @@ CommandAPI - API для обработки пользовательских ко
 
 Обязательно все команды должны быть прописаны в ancapplugin.yml:
 
+```yaml
     commands:
       list:
         - language
       aliases:
         language:
           - lang
+```
 
 (aliases не обязательно прописывать)
 
