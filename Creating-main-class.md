@@ -2,6 +2,7 @@ Generally, plugin for AncapFramework created exactly the same, as a plugin for B
 
 Here's the main class of plugin, created on AncapFramework. Note that in the method onEnable() called onEnable() from superclass.
 
+```java
     public final class AncapLibrary extends AncapPlugin {
     
         @Override
@@ -10,3 +11,4 @@ Here's the main class of plugin, created on AncapFramework. Note that in the met
             // code
         }
     }
+```
