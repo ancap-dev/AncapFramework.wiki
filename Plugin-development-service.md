@@ -48,3 +48,8 @@ Turning to me, you can be sure that you will not spend a single extra ruble beca
 * Adding additional features to the plugin
 ### Discounts
 You can get a 50% discount on development if you agree to have a plugin written to your order become open source
+
+# Contacts
+* VK - https://vk.com/vovanchikputin
+* Telegram - https://t.me/ancap_kun
+* Discord - Xvideos#7856
