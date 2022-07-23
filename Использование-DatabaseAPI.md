@@ -7,6 +7,7 @@ DatabaseAPI предоставляет возможность в несколь�
 
 Примерно так выглядит подключение к базе данных:
 
+```java
     private ConnectionProvider connectionProvider; // ConnectionProvider предоставляет Connection для работы с БД
 
     private void loadDatabase() {
@@ -29,6 +30,7 @@ DatabaseAPI предоставляет возможность в несколь�
                  }
         ).load().provider();
     }
+```
 
 После соединения можно как угодно работать с ConnectionProvider.
 
