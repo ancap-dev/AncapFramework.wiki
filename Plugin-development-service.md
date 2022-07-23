@@ -22,18 +22,18 @@ I am also the owner of a large ANCAPMINE server with a lot of my own development
 
 ## Approximate prices
 
-* Plugin development - from 1000 rubles
-* Full server development - from 2500 rubles
-* Fashion development - from 2000 rubles
-* Emergency fix of bugs in already existing foreign plugins - from 100 rubles
+* Plugin development - from 20$
+* Full server development - from 50$
+* Forge/fabric mods development - from 40$
+* Emergency fix of bugs in already existing foreign plugins - from 5$
 
-However, the minimum threshold is not described above, but approximate prices, small tasks can be done cheaper.
+However, its not the minimum threshold, but approximate prices, small tasks can be done cheaper.
 
-I work on full prepayment, or for a large task, sequential payment is possible, but also with partial prepayment.
+I work on full prepayment. However, in the large task case, sequential payment is possible, but also with partial prepayment.
 
 ## Work plan
 
-You describe to me what you need - I say the price - you pay - after the stated deadline or before the plugin will be ready. Before paying, I will provide you with options on how to save money - I will show you free plugins or paid ones, the purchase of which will be cheaper than a new development.
+You describe to me what you need - I say the price - you pay - before the stipulated deadline plugin will be ready. Before paying, I will provide you with options on how to save money - I will show you free plugins or paid ones, the purchase of which will be cheaper than a new development.
 
 Turning to me, you can be sure that you will not spend a single extra ruble because of your ignorance.
 
@@ -42,7 +42,7 @@ Turning to me, you can be sure that you will not spend a single extra ruble beca
 * Repair of any defects (however, you can be sure that you will not take advantage of this opportunity - the work is carried out at the highest level of quality)
 * Warranty for fixing bugs and flaws - 100 years
 ### Paid additional options
-* Making edits (it is possible and free in some cases)
+* Making edits (maybe free in some cases)
 * Adding additional features to the plugin
 ### Discounts
 You can get a 50% discount on development if you agree to have a plugin written to your order become open source
