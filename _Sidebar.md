@@ -9,4 +9,4 @@
     * [[Использование MaterialAPI]]
     * [[Использование WorldIteratorAPI]]
 * **[[Дополнительные возможности]]**
-    * [[AncapMinimalisticPlugin]]
+    * [[Услуги разработки плагинов для MineCraft]]
