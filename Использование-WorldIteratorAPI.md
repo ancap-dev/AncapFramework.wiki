@@ -5,6 +5,7 @@ WorldIteratorAPI использует координатную систему и
 
 Для итерации по миру можно сделать вот так:
 
+```java
     World world = Bukkit.getWorld("world");
     new WorldIterator(
             world,
@@ -13,3 +14,4 @@ WorldIteratorAPI использует координатную систему и
     ).iterator().forEachRemaining(chunk -> {
         // doing something with every chunk
     });
+```
