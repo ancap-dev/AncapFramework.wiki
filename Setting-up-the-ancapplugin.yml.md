@@ -3,5 +3,5 @@ ancapplugin.yml is a small file, that have to be placed near to plugin.yml in yo
 Its filled like this:
 
 ```yaml
-    plugin_id: 14261 # ID of your plugin from BStats
+    id: 14261 # ID of your plugin from BStats
 ```
