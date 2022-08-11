@@ -48,15 +48,6 @@ Turning to me, you can be sure that you will not spend a single extra ruble beca
 * Making edits (maybe free in some cases)
 * Adding additional features to the plugin
 
-### Discounts
-* You can get a 20% discount on development if you agree to have a plugin written to your order become open source
-* You can get a 3% discount if you agree to leave a link to me in the plugin you ordered
-* You can get a 4% discount if you place an order not on Saturday or Sunday
-* You can get a 2% discount if you need a plugin for the latest version of the game and Java
-* Each order gives 9% cashback on the following orders!
-* And you can also get 2% cashback on the next order for writing a review (honest, not hypocritically positive for the sake of a discount)
-* ...and another 2% for a detailed review of the purchase of the plugin
-
 # Contacts
 * VK - https://vk.com/vovanchikputin
 * Telegram - https://t.me/ancap_kun
