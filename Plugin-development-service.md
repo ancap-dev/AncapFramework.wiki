@@ -29,8 +29,6 @@ I am also the owner of a large ANCAPMINE server with a lot of my own development
 
 > I take care of all additional expenses incurred during development. The development price will never be higher than the one agreed upon initially.
 
-However, its not the minimum threshold, but approximate prices, super small tasks can be done cheaper.
-
 I work on full prepayment. However, in the large task case, sequential payment is possible, but also with partial prepayment.
 
 ## Work plan
