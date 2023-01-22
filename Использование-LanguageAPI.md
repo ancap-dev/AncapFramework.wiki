@@ -10,25 +10,31 @@ LanguageAPI представляет из себя API, к которому мо
 
 ## Загрузка локалей
 
-    LAPI.loadLocale(
-        "ru.ancap.framework.messages.example", // id сообщения
-        "Пример локализованного сообщения на русском языке", // локализация сообщения
-        Language.RU // язык локализации
-    );
+```java
+LAPI.loadLocale(
+    "ru.ancap.framework.messages.example", // id сообщения
+    "Пример локализованного сообщения на русском языке", // локализация сообщения
+    Language.RU // язык локализации
+);
+```
 
 ## Установка языка для игрока
 
-    LAPI.setupLanguage(
-        Player#getName, // id игрока для сохранения его языка
-        Language.RU // устанавливаемый язык игрока
-    );
+```java
+LAPI.setupLanguage(
+    Player#getName, // id игрока для сохранения его языка
+    Language.RU // устанавливаемый язык игрока
+);
+```
 
 ## Получение локализованного сообщения
 
-    return LAPI.localized(
-        "ru.ancap.framework.messages.example", // id сообщения
-        Player#getName() // id игрока, для которого вернуть локализованное сообщение
-    );
+```java
+return LAPI.localized(
+    "ru.ancap.framework.messages.example", // id сообщения
+    Player#getName() // id игрока, для которого вернуть локализованное сообщение
+);
+```
 
 # Использование на проде
 Однако, не всегда удобно использовать вышеперечисленные низкоуровневые операции. AncapFramework предоставляет альтернативные, более удобные способы подгрузки локалей в LAPI.
@@ -36,27 +42,39 @@ LanguageAPI представляет из себя API, к которому мо
 ## Запись локалей в виде .yml файла
 AncapFramework предоставляет следующий стандарт записи локалей в виде .yml файла:
 
-    language: ru
+```yaml
+language: ru
 
-    ru:
-      ancap:
-        framework:
-          messages:
-            languages:
-              ru: "русский"
-              en: "английский"
-            no-args: "Недостаточно аргументов. Необходимо на %COUNT% больше, чем введено."
-            unknown-command: "Неизвестная команда: %COMMAND%"
-            no-perms: "Для выполнения этого действия нужно иметь разрешение %PERMISSION%!"
-            enter-language: "Команда /language предназначена для выбора серверного языка. Используйте её так: /language set <код языка>, где код языка может быть любым из стандарта ISO 639-1."
-            incorrect-args: "Неверный аргумент \"%ARG%\"."
-            language:
-              change: "Твой язык изменён на %LANG%."
+ru:
+  ancap:
+    framework:
+      messages:
+        languages:
+          ru: "русский"
+          en: "английский"
+        no-args: "Недостаточно аргументов. Необходимо на %COUNT% больше, чем введено."
+        unknown-command: "Неизвестная команда: %COMMAND%"
+        no-perms: "Для выполнения этого действия нужно иметь разрешение %PERMISSION%!"
+        enter-language: "Команда /language предназначена для выбора серверного языка. Используйте её так: /language set <код языка>, где код языка может быть любым из стандарта ISO 639-1."
+        incorrect-args: "Неверный аргумент \"%ARG%\"."
+        language:
+        change: "Твой язык изменён на %LANG%."
+```
 
 В корне файла должна быть запись `language: <lang>`, говорящая о том, локали какого языка описаны в файле. 
 
 ## Автоматическая подгрузка локалей
 Чтобы автоматически загрузить локали в LAPI, назовите файлы локалей в формате `locale_<number>.yml`, где <number> - последовательные номера локалей (начиная с нуля) и расположите эти файлы в папке с ресурсами вашего плагина. При вызове метода `this.loadLocales()` из наследника AncapPlugin эти файлы автоматически загрузятся в базу.
 
-# Особенности реализации LanguageAPI в AncapPlugin
-Реализованное LanguageAPI в AncapPlugin предоставляет возможность игрокам самостоятельно выбрать серверный язык командой `/language set <code>`.
+## LAPICommunicator
+Игрокам можно отправлять непосредственно ID строк через LAPICommunicator:
+
+```java
+LAPICommunicator communicator = new LAPICommunicator(CommandSender);
+communicator.send("ru.ancap.messages.test");
+```
+
+LAPICommunicator построен поверх Communicator, который выполняет все рутинные задачи при отправке сообщения игрокам - окрашивание в цвета, разбиение на строки, установку плейсхолдеров, и даже добавляет поддержку MiniMessage.
+
+# Особенности реализации LanguageAPI в Artifex
+Реализованное LanguageAPI в Artifex предоставляет возможность игрокам самостоятельно выбрать серверный язык командой `/language set <code>`.
