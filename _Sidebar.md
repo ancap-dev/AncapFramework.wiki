@@ -4,6 +4,7 @@
     * [[Настройка ancapplugin.yml]]
     * [[Использование LanguageAPI]]
     * [[Использование CommandAPI]]
+      * [[Основы]]
       * [[CommandDelegator]]
       * [[Arguments]]
       * [[FiniteCommandTarget]]
