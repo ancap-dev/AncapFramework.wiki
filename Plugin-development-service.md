@@ -25,7 +25,7 @@ I am also the owner of a large ANCAPMINE server with a lot of my own development
 * Plugin development - from 20$
 * Full server development - from 50$
 * Forge/fabric mods development - from 40$
-* Emergency fix of bugs in already existing foreign plugins - from 5$
+* Emergency fix of bugs in already existing foreign plugins - from 20$
 
 > I take care of all additional expenses incurred during development. The development price will never be higher than the one agreed upon initially.
 
