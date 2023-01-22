@@ -32,4 +32,4 @@ The framework solves most of the routine tasks that arise when creating a plugin
 
 # Wiki
 
-All information about the framework can be found on [wiki] (https://github.com/ancap-dev/AncapFramework/wiki).
+All information about the framework can be found on [wiki](https://github.com/ancap-dev/AncapFramework/wiki).
