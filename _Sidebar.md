@@ -23,3 +23,4 @@
     * [[Using the WorldIteratorAPI]]
 * **[[Additional abilities]]**
     * [[Plugin development service]]
+* **[[English Readme]]**
