@@ -11,6 +11,7 @@
       * [[Arguments]]
       * [[FiniteCommandTarget]]
     * [[Использование DatabaseAPI]]
+      * [[Типы баз данных]]
     * [[Использование EventAPI]]
     * [[Использование MaterialAPI]]
     * [[Использование WorldIteratorAPI]]
