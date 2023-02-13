@@ -6,7 +6,7 @@ private private final Map<String, CommandOperator> executors = Map.of(
     "language", new LanguageCommandOperator(),
     "foo", new FooOperator(),
     "bar", new BarOperator(),
-    "baz", "new BazOperator()
+    "baz", new BazOperator()
 );
 
 @Getter
