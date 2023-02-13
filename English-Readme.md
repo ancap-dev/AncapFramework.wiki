@@ -29,4 +29,4 @@ AncapFramework is a modular project by design, and in order to work with it, you
 
 # Wiki
 
-All information about the framework can be found on [wiki] (https://github.com/ancap-dev/AncapFramework/wiki).
+All information about the framework can be found on [wiki](https://github.com/ancap-dev/AncapFramework/wiki).
