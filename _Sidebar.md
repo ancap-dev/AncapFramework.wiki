@@ -5,6 +5,7 @@
     * [[Использование AncapPluginAPI]]
       * [[Авторегистрация]]
     * [[Использование LanguageAPI]]
+    * [[Использование CommunicatorAPI]]
     * [[Использование CommandAPI]]
       * [[Основы]]
       * [[CommandDelegator]]
