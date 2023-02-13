@@ -12,7 +12,7 @@ private private final Map<String, CommandOperator> executors = Map.of(
 @Getter
 private final List<Listener> listeners = List.of(
     new OchkoListener(),
-    new PuniaListener(,)
+    new PuniaListener()
 );
 ```
 
