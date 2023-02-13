@@ -19,8 +19,6 @@
     * [[Использование MaterialAPI]]
     * [[Использование WorldIteratorAPI]]
     * [[Использование BukkitUtil]]
-* **[[Дополнительные возможности]]**
-    * [[Услуги разработки плагинов для MineCraft]]
 
 ## **Contents**
 * **[[Creating the plugin]]**
@@ -32,6 +30,5 @@
     * [[Using the  EventAPI]]
     * [[Using the MaterialAPI]]
     * [[Using the WorldIteratorAPI]]
-* **[[Additional abilities]]**
-    * [[Plugin development service]]
+
 * **[[English Readme]]**
