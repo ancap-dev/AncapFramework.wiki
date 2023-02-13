@@ -22,7 +22,7 @@ AncapFramework is a modular project by design, and in order to work with it, you
 <dependency>
     <groupId>com.github.ancap-dev</groupId>
     <artifactId>AncapFramework</artifactId>
-    <version>see above</version>.
+    <version>see above</version>
     <scope>provided</scope
 </dependency>
 ```
