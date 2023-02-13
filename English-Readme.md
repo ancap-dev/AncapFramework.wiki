@@ -11,7 +11,7 @@ The framework solves most of the routine tasks that arise when creating a plugin
 # Plugin
 ![Release](https://jitpack.io/v/ancap-dev/AncapFramework.svg?style=flat-square)
 
-AncapFramework is a modular project by design, and in order to work with it, you have to plug each module separately, collecting dozens of dependencies in a large project. But the repository where AncapFramework is hosted has a different opinion on this, and has bundled everything together (even with internal logic, bastards!), so everything can be plugged at once by the following code in Maven:
+AncapFramework is a modular project by design, and in order to work with it, you have to plug each module separately, collecting dozens of dependencies in a large project. But the repository where AncapFramework is hosted has a different opinion on this, and has bundled everything together (even with internal logic!), so everything can be plugged at once by the following code in Maven:
 
 ```xml
 <repository>
