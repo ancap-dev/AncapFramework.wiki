@@ -1,4 +1,4 @@
-Ancapplugin.yml is a small file that should be placed next to plugin.yml in your plugin.
+ancapplugin.yml is a small file that should be placed next to plugin.yml in your plugin.
 
 It is filled in like this:
 
