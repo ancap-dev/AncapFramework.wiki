@@ -26,7 +26,7 @@ Let's break down what the annotations mean. @Configure defines your own path to 
 
 You can load data into the class as follows:
 
-``java
+```java
 AnnotationConfig.load(YourConfig.class, section);
 ```
 
