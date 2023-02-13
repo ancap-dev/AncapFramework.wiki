@@ -8,7 +8,7 @@ public final class AncapLibrary extends AncapPlugin {
     @Override
     public void onEnable() {
         super.onEnable();
-            // code
+        // code
     }
 
 }
