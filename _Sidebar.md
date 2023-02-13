@@ -24,11 +24,22 @@
 * **[[Creating the plugin]]**
     * [[Creating main class]]
     * [[Setting up the ancapplugin.yml]]
+    * [[Using the AncapPluginAPI]]
+      * [[Autoregistration]]
     * [[Using the LanguageAPI]]
+    * [[Using the CommunicatorAPI]]
+    * [[Using the ConfigurationAPI]]
     * [[Using the CommandAPI]]
+      * [[Fundamentals]]
+      * [[CommandDelegator]]
+      * [[Arguments]]
+      * [[Adviser]]
+      * [[Custom CommandOperator's]]
     * [[Using the DatabaseAPI]]
-    * [[Using the  EventAPI]]
+      * [[Database types]]
+    * [[Using the EventAPI]]
     * [[Using the MaterialAPI]]
     * [[Using the WorldIteratorAPI]]
+    * [[Using the BukkitUtil]]
 
 * **[[English Readme]]**
