@@ -1,1 +1,1 @@
-AncapPluginAPI is the heart of the AncapFramework.
+AncapPluginAPI is the way you connect to the AncapFramework.
