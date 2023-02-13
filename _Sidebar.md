@@ -12,6 +12,7 @@
       * [[CommandDelegator]]
       * [[Arguments]]
       * [[Adviser]]
+      * [[Собственные CommandOperator'ы]]
     * [[Использование DatabaseAPI]]
       * [[Типы баз данных]]
     * [[Использование EventAPI]]
