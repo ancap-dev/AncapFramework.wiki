@@ -14,7 +14,7 @@ private void loadDatabase() {
     this.database = new DatabaseFromConfig(
             this, // JavaPlugin
             AncapPluginConfig.loaded().getDatabaseConnectionSection(), // Здесь ConfigurationSection с настройками соединения, о нём ниже
-    ).load().provider();
+    ).load();
 }
 ```
 
