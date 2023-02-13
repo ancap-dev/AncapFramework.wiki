@@ -30,4 +30,4 @@ public class PollutedConfig {
 AnnotationConfig.load(YourConfig.class, section);
 ```
 
-где YourConfig - твой конфиг, а section - конфигурационная секция, из которой надо брать данные.
+где YourConfig - ваш конфиг, а section - конфигурационная секция, из которой надо брать данные.
