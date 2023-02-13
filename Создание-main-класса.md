@@ -10,5 +10,6 @@ public final class AncapLibrary extends AncapPlugin {
         super.onEnable();
             // code
     }
+
 }
 ```
