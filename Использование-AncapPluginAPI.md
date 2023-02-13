@@ -1,1 +1,1 @@
-AncapPluginAPI - сердце AncapFramework.
+AncapPluginAPI - это способ подключения к AncapFramework.
