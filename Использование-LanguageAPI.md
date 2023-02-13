@@ -73,7 +73,7 @@ LAPI можно интегрировать с CommunicatorAPI и отправл�
 Communicator communicator = new Communicator(sender);
 communicator.send(new LAPIMessage(
     Artifex.class, "not-enough-money",
-    new Placeholder("lack", item.price() - player().balance())
+    new Placeholder("lack", new Message(item.price() - player().balance()))
 ));
 ```
 
