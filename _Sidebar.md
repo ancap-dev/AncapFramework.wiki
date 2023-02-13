@@ -9,7 +9,6 @@
       * [[Основы]]
       * [[CommandDelegator]]
       * [[Arguments]]
-      * [[FiniteCommandTarget]]
     * [[Использование DatabaseAPI]]
       * [[Типы баз данных]]
     * [[Использование EventAPI]]
