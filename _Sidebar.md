@@ -6,6 +6,7 @@
       * [[Авторегистрация]]
     * [[Использование LanguageAPI]]
     * [[Использование CommunicatorAPI]]
+    * [[Использование ConfigurationAPI]]
     * [[Использование CommandAPI]]
       * [[Основы]]
       * [[CommandDelegator]]
