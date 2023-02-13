@@ -66,15 +66,17 @@ ru:
 ## Автоматическая подгрузка локалей
 Чтобы автоматически загрузить локали в LAPI, назовите файлы локалей в формате `locale_<number>.yml`, где <number> - последовательные номера локалей (начиная с нуля) и расположите эти файлы в папке с ресурсами вашего плагина. При вызове метода `this.loadLocales()` из наследника AncapPlugin эти файлы автоматически загрузятся в базу.
 
-## LAPICommunicator
-Игрокам можно отправлять непосредственно ID строк через LAPICommunicator:
+## LAPIMessage
+LAPI можно интегрировать с CommunicatorAPI и отправлять игрокам LAPIMessage:
 
 ```java
-LAPICommunicator communicator = new LAPICommunicator(CommandSender);
-communicator.send("ru.ancap.messages.test");
+Communicator communicator = new Communicator(sender);
+communicator.send(new LAPIMessage(
+    Artifex.class, "not-enough-money",
+    new Placeholder("lack", item.price() - player().balance())
+));
 ```
 
-LAPICommunicator построен поверх Communicator, который выполняет все рутинные задачи при отправке сообщения игрокам - окрашивание в цвета, разбиение на строки, установку плейсхолдеров, и даже добавляет поддержку MiniMessage.
 
 # Особенности реализации LanguageAPI в Artifex
 Реализованное LanguageAPI в Artifex предоставляет возможность игрокам самостоятельно выбрать серверный язык командой `/language set <code>`.
