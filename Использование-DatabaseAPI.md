@@ -46,7 +46,7 @@ connection:
 
 Вот пример:
 
-```yaml
+```java
 AncapPay.DATABASE = ConfigurationDatabase.builder()
     .autoSave(10)
     .plugin(this)
