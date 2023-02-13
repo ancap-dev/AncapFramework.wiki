@@ -10,11 +10,10 @@ public class BarExecutor extends CommandTarget {
     public BarExecutor() {
         super(
           new Arguments(
-            typeNameProvider,
             new Accept(
-              new Argument("money-mount", new NumberTransformer())
-              new Argument("promocode", new PromocodeTransformer())
-              new Argument("foo", new FooTransformer(), /* опционально */ true)
+              new Argument("money-mount", new NumberExtractor())
+              new Argument("promocode", new PromocodeExtractor())
+              new Argument("foo", new FooExtractor(), /* опционально */ true)
             ),
             dispatch -> {
                 Long money = dispatch.arguments().get("money-amount", Long.class);
