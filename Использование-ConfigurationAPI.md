@@ -28,10 +28,11 @@ AnnotationConfig умеет читать только следующие тип�
 
 - Long
 - Double
-- Material
+- String
 - Boolean
 - List< T>
 - Map<String, T>
+- Material
 
 где T любой из поддерживаемых нон-дженерик типов и указывается через @GenericType(<class>.class).
 
