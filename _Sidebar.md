@@ -19,7 +19,7 @@
     * [[Использование MaterialAPI]]
     * [[Использование WorldIteratorAPI]]
     * [[Использование BukkitUtil]]
-    * [[Использование RecourceAPI]]
+    * [[Использование ResourceAPI]]
 
 ## **Contents**
 * **[[Creating the plugin]]**
