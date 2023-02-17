@@ -1,54 +1,54 @@
-DatabaseAPI is an API for working with databases.
+DatabaseAPI - API for working with databases.
 
 ## Description
-DatabaseAPI provides the ability to connect your plugin to an SQL database in a few lines. What is noteworthy is that you do not need to care at all about what kind of database it is - all database connections are fully configured in config.yml from AncapPlugin.
+DatabaseAPI provides a few lines to connect your plugin to a database - SQL or based on Bukkit configs (not recommended to use, left to maintain backward compatibility with legacy code). What's noteworthy - you don't need to worry about what kind of database it is at all inside the code - all database connections are fully configured in AncapPlugin's config.yml.
 
 ## Getting started
 
-This is what a database connection looks like:
+This is roughly what a database connection looks like:
 
 ```java
-    private ConnectionProvider connectionProvider; // ConnectionProvider предоставляет Connection для работы с БД
+private SQLDatabase database; // SQLDatabase provides several ways of accessing the database, including via the bare Connection from JDBC and via ORMLite
 
-    private void loadDatabase() {
-        this.connectionProvider = new ConfigDatabaseLoader(
-                 this, // JavaPlugin
-                 this.getAncap().getGlobalDatabaseProperties(), // AncapPlugin имплементирует это API и предоставляет сюда настройки из своего config.yml
-                 AncapPluginConfig.loaded().getDatabaseConnectionSection(), // Здесь ConfigurationSection с настройками соединения, о нём ниже
-                 (context) -> { // Запрос, который выполняется при первом подключении к базе данных
-                     String sql = """
-                                  CREATE TABLE Languages (
-                                  name VARCHAR(32) PRIMARY KEY,
-                                  language_code VARCHAR(8) 
-                                  );
-                                  """;
-                     try (PreparedStatement statement = context.connection().prepareStatement(sql)) {
-                         statement.execute();
-                     } catch (SQLException e) {
-                         throw new RuntimeException(e);
-                     }
-                 }
-        ).load().provider();
-    }
+private void loadDatabase() {
+    this.database = new DatabaseFromConfig(
+            this, // JavaPlugin
+            AncapPluginConfig.loaded().getDatabaseConnectionSection(), // Here is the ConfigurationSection with the connection settings, about it below
+    ).load();
+}
 ```
 
-After the connection, you can work with ConnectionProvider as you like.
+After the connection, you can work with SQLDatabase however you want, including using the ORMLite added to it to store your data.
 
-## Connection Setup
+## Setting up a connection
 DatabaseAPI is able to read the database connection settings in the following standard in .yml files:
 
+
 ```yaml
-    connection:
-      # тип базы данных - из тех, что прописаны в настройках AncapPlugin
-      type: sqlite
-      remote:
-        host: "127.0.0.1"
-        name: "ancap-plugin-database"
-        user: "ancap-plugin-user"
-        password: "qwerty"
-        port: 3306
-      file:
-        name: "langs.db"
+connection:
+  # database type - from those available (see [[Database Types]])
+  type: sqlite
+  remote:
+    host: "127.0.0.1"
+    name: "ancap-plugin-database"
+    user: "ancap-plugin-user"
+    password: "qwerty"
+    port: 3306
+  file:
+    name: "langs.db"
 ```
 
-From the example above, in order for the loader to read the settings, it needs to pass the configuration section called connection in the .yml file above. That is, for the specific example above, call section from the root ConfigurationSection.getConfigurationSection("connection").
+From the example above, in order for the loader to read the settings, it needs to pass the configuration section named connection in the .yml file above. That is, for the specific example above, from the root ConfigurationSection call section.getConfigurationSection("connection").
+
+## Database from config
+
+It's even easier to configure than a SQL database, and it's done through the ConfigurationDatabase.builder() builder. You can configure the frequency of the autosave and the file in which the database will be written. You can also tell the framework to create it for you, without creating the database file yourself. In that case you will only have to pass your plugin object (JavaPlugin).
+
+Here is an example:
+
+```java
+AncapPay.DATABASE = ConfigurationDatabase.builder()
+    .autoSave(10)
+    .plugin(this)
+    .build();
+```
