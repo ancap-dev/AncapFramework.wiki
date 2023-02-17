@@ -46,24 +46,22 @@ CommandAPI is an API for processing user commands in Minecraft.
 
 ```java
     public LanguageCommandExecutor() {
-            super(
-                    new CommandDelegator(
-                            new Raw(
-                                    new Adviser(sender -> LAPI.localized(AncapPlugin.MESSAGE_DOMAIN+"enter-language", sender.getName()))
-                            ),
-                            new SubCommand(
-                                    new StringDelegatePattern("set"),
-                                    new FiniteCommandTarget(
-                                            new SingleArgumenter(LanguageChangeEvent :: new),
-                                            write -> write.getSpeaker().sendTabs(List.of(
-                                                    "ru",
-                                                    "en",
-                                                    "uk"
-                                            ))
-                                    )
-                            )
-                    )
-            );
+            super(new Delegate(
+                new Raw(
+                    new Adviser(sender -> LAPI.localized(AncapPlugin.MESSAGE_DOMAIN+"enter-language", sender.getName()))
+                ),
+                new SubCommand(
+                    new StringDelegatePattern("set"),
+                    new FiniteCommandTarget(
+                        new SingleArgumenter(LanguageChangeEvent :: new),
+                        write -> write.getSpeaker().sendTabs(List.of(
+                            "ru",
+                            "en",
+                            "uk"
+                        ))
+                     )
+                )
+            ));
     }
 ```
 
