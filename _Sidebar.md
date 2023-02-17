@@ -9,7 +9,7 @@
     * [[Использование ConfigurationAPI]]
     * [[Использование CommandAPI]]
       * [[Основы]]
-      * [[Класс CommandDelegator]]
+      * [[Класс Delegate]]
       * [[Класс Arguments]]
       * [[Класс Adviser]]
       * [[Собственные CommandOperator'ы]]
