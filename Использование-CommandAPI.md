@@ -48,9 +48,7 @@ CommandAPI - API для обработки пользовательских ко
 ```java
     public LanguageCommandExecutor() {
             super(new Delegate(
-                new Raw(
-                    new Adviser(sender -> LAPI.localized(AncapPlugin.MESSAGE_DOMAIN+"enter-language", sender.getName()))
-                ),
+                new Raw(new Advice(new LAPIMessage(Artifex.class, "enter-language"))),
                 new SubCommand(
                     new StringDelegatePattern("set"),
                     new FiniteCommandTarget(
