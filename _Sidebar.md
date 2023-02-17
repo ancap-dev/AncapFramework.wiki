@@ -11,7 +11,7 @@
       * [[Основы]]
       * [[Класс Delegate]]
       * [[Класс Arguments]]
-      * [[Класс Adviser]]
+      * [[Классы Advice и Reply]]
       * [[Собственные CommandOperator'ы]]
     * [[Использование DatabaseAPI]]
       * [[Типы баз данных]]
