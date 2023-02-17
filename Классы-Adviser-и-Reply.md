@@ -1,6 +1,6 @@
 **Advice** - очень простой CommandOperator, который отправляет игроку всего одно сообщение. Такой небольшой функционал негде больше применить, как для помощи игроку в выполнении команды - от сюда Adviser и получил своё название. 
 
-Advice может находиться на месте любого CommandDelegator или Arguments. Вот один из способов его создания:
+Advice может находиться на месте любого Delegate или Arguments. Вот один из способов его создания:
 
 ```java
 new Advice(new LAPIMessage(Artifex.class, "command.language.enter-language"))
