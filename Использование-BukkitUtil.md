@@ -9,6 +9,3 @@ BukkitUtil - это набор мало связанных утилит, рас�
 
 ## AudienceProvider
 Поставляет, по запросу, BukkitAudiences из kyori. Ничего дополнительно инициализировать не надо, всё уже готово.
-
-## PluginResourceSource
-Ранее был в AncapPluginAPI, но теперь находится тут. Позволяет создать ResourceSource - объект для доступа к данным из папки resources в виде InputStream вашего плагина, будь то database.yml или pic.png.
