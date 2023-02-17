@@ -34,7 +34,7 @@
       * [[Fundamentals]]
       * [[Delegate class]]
       * [[Arguments class]]
-      * [[Advice class]]
+      * [[Advice and Reply classes]]
       * [[Custom CommandOperator's]]
     * [[Using the DatabaseAPI]]
       * [[Database types]]
