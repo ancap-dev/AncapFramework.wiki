@@ -6,21 +6,20 @@
 public class FooExecutor extends CommandTarget {
 
     public FooExecutor() {
-        super(
-                new Delegate(
-                        new SubCommand(
-                                new StringDelegatePattern( /* основной аргумент */ "foo",  /* алиасы */ "foo1", "foo2"),
-                                new CommandDelegator( /* code */)
-                        ),
-                        new SubCommand(
-                                new StringDelegatePattern("bar", "baz"),
-                                new Arguments(/* code */)
-                        ),
-                        new SubCommand(
-                                new StringDelegatePattern("ochko"),
-                                new Advice(/* code */)
-                        ),
-                )
-        );
+        super(new Delegate(
+                    new SubCommand(
+                            new StringDelegatePattern( /* основной аргумент */ "foo",  /* алиасы */ "foo1", "foo2"),
+                            new CommandDelegator( /* code */)
+                    ),
+                    new SubCommand(
+                            new StringDelegatePattern("bar", "baz"),
+                            new Arguments(/* code */)
+                    ),
+                    new SubCommand(
+                            new StringDelegatePattern("ochko"),
+                            new Advice(/* code */)
+                    ),
+        ));
     }
 }
+```
