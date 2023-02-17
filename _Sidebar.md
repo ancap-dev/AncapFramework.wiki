@@ -42,5 +42,6 @@
     * [[Using the MaterialAPI]]
     * [[Using the WorldIteratorAPI]]
     * [[Using the BukkitUtil]]
+    * [[Using the ResouceAPI]]
 
 * **[[English Readme]]**
