@@ -9,7 +9,7 @@ public class FooExecutor extends CommandTarget {
         super(new Delegate(
                     new SubCommand(
                             new StringDelegatePattern( /* основной аргумент */ "foo",  /* алиасы */ "foo1", "foo2"),
-                            new CommandDelegator( /* code */)
+                            new Delegate( /* code */)
                     ),
                     new SubCommand(
                             new StringDelegatePattern("bar", "baz"),
