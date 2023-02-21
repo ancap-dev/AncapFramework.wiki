@@ -45,21 +45,20 @@ CommandAPI is an API for processing user commands in Minecraft.
 **And how would it be written with CommandAPI from AncapFramework...**
 
 ```java
-    public LanguageCommandExecutor() {
-            super(new Delegate(
-                new Raw(new Advice(new LAPIMessage(Artifex.class, "enter-language"))),
+public LanguageChangeInput() {
+        super(new Delegate(
+                new Raw(new Advice(new LAPIMessage(Artifex.class, "command.language.enter-language"))),
                 new SubCommand(
-                    new StringDelegatePattern("set"),
-                    new FiniteCommandTarget(
-                        new SingleArgumenter(LanguageChangeEvent :: new),
-                        write -> write.getSpeaker().sendTabs(List.of(
-                            "ru",
-                            "en",
-                            "uk"
-                        ))
-                     )
+                        new StringDelegatePattern("set"),
+                        new Arguments(
+                                new Accept(new Argument("language", new Self())),
+                                dispatch -> {
+                                    LAPI.setupLanguage(dispatch.source().sender().getName(), Language.of(dispatch.arguments().get("language", String.class)));
+                                    new Communicator(dispatch.source().sender()).send(new LAPIMessage(Artifex.class, "command.language.setup"));
+                                }
+                        )
                 )
-            ));
+        ));
     }
 ```
 
