@@ -46,22 +46,21 @@ CommandAPI - API для обработки пользовательских ко
 **И как бы это написали с CommandAPI от AncapFramework...**
 
 ```java
-    public LanguageCommandExecutor() {
-            super(new Delegate(
-                new Raw(new Advice(new LAPIMessage(Artifex.class, "enter-language"))),
-                new SubCommand(
-                    new StringDelegatePattern("set"),
-                    new FiniteCommandTarget(
-                        new SingleArgumenter(LanguageChangeEvent :: new),
-                        write -> write.getSpeaker().sendTabs(List.of(
-                            "ru",
-                            "en",
-                            "uk"
-                        ))
-                     )
-                )
-            ));
-    }
+public LanguageChangeInput() {
+    super(new Delegate(
+        new Raw(new Advice(new LAPIMessage(Artifex.class, "command.language.enter-language"))),
+        new SubCommand(
+            new StringDelegatePattern("set"),
+            new Arguments(
+                new Accept(new Argument("language", new Self())),
+                dispatch -> {
+                    LAPI.setupLanguage(dispatch.source().sender().getName(), Language.of(dispatch.arguments().get("language", String.class)));
+                    new Communicator(dispatch.source().sender()).send(new LAPIMessage(Artifex.class, "command.language.setup"));
+                }
+            )
+        )
+    ));
+}
 ```
 
 # Регистрация команд
